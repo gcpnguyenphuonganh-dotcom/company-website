@@ -107,7 +107,7 @@ export default function ContactUs() {
       <div className="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-[1fr_1.3fr] gap-16 items-start">
         {/* ── left ── */}
         <div className="pt-2">
-          <h2 className="text-4xl xl:text-5xl font-extrabold text-[#0d2444] leading-tight tracking-tight mb-4">
+          <h2 className="text-[28px] sm:text-4xl xl:text-5xl font-extrabold text-[#0d2444] leading-tight tracking-tight mb-4">
             {t("contact.heading")}
           </h2>
           <p className="text-[15px] text-slate-500 text-justify leading-relaxed mb-8 max-w-md">
