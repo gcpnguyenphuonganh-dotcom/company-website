@@ -98,7 +98,7 @@ export default function HeroSection() {
               }`}
           >
             <span className="w-1 h-1 sm:w-2 sm:h-2 bg-green-400 rounded-full animate-pulse shrink-0" />
-            <span className="text-white/80 text-[7px] leading-[10px] sm:text-sm">
+            <span className="text-white/80 text-[8px] leading-[12px] sm:text-sm">
               {t("hero.badge")}
             </span>
           </div>
