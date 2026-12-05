@@ -226,7 +226,11 @@ export default function TitleTabsSection() {
                       color: "#020c1a",
                       whiteSpace: "pre-line",
                       fontWeight: item.id === "mission" ? 500 : undefined,
-                      fontSize: item.id === "mission" ? "clamp(12px, 3.2vw, 2.25rem)" : "clamp(1.2rem, 3.5vw, 2.625rem)",
+                      fontSize: item.id === "mission"
+                        ? "clamp(12px, 3.2vw, 2.25rem)"
+                        : item.id === "quality"
+                          ? "clamp(13px, 3.5vw, 2.625rem)"
+                          : "clamp(1.2rem, 3.5vw, 2.625rem)",
                     }}
                   >
                     {item.content}
