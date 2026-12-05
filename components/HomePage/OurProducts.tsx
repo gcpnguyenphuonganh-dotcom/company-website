@@ -126,7 +126,7 @@ export default function ProductsPreview() {
   if (products.length === 0) return null
 
   return (
-    <section ref={sectionRef} className="py-24 bg-muted/30 overflow-hidden">
+    <section ref={sectionRef} className="py-8 sm:py-16 md:py-24 bg-muted/30 overflow-hidden">
       <div className="container mx-auto px-4">
 
         {/* Header */}
