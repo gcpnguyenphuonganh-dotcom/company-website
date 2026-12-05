@@ -182,7 +182,7 @@ export default function TitleTabsSection() {
                     style={{
                       fontFamily: fontMincho,
                       color: "#020c1a",
-                      fontSize: "clamp(1.2rem, 3.5vw, 2.625rem)",
+                      fontSize: "clamp(12px, 3.5vw, 2.625rem)",
                     }}
                   >
                     {(item.content as string)
