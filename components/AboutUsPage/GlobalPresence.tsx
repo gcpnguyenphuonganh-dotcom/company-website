@@ -214,6 +214,7 @@ export default function GlobalPresence() {
 
 /* ── One company (flag + name, offices indented underneath) ── */
 function CompanyItem({ company: c, tabbable }: { company: CompanyLocation; tabbable: boolean }) {
+  const { t } = useTranslation("common");
   return (
     <article className="py-6 border-b border-slate-200 last:border-b-0">
       <div className="flex items-center gap-3">
@@ -226,6 +227,24 @@ function CompanyItem({ company: c, tabbable }: { company: CompanyLocation; tabba
         {c.offices.map((o, i) => (
           <OfficeItem key={i} office={o} tabbable={tabbable} />
         ))}
+
+        {/* URL – only for companies that have a website */}
+        {c.website && (
+          <p className="text-[13px] text-slate-600 -mt-3.5">
+            <span className="text-[11px] font-semibold text-slate-400 mr-1.5">
+              {t("about.global.url", "URL")}
+            </span>
+            <a
+              href={c.website}
+              target="_blank"
+              rel="noopener noreferrer"
+              tabIndex={tabbable ? 0 : -1}
+              className="hover:text-[#013478] hover:underline underline-offset-2 break-all"
+            >
+              {c.website}
+            </a>
+          </p>
+        )}
       </div>
     </article>
   );
