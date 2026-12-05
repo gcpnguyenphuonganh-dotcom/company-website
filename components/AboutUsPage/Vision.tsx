@@ -226,7 +226,7 @@ export default function TitleTabsSection() {
                       color: "#020c1a",
                       whiteSpace: "pre-line",
                       fontWeight: item.id === "mission" ? 500 : undefined,
-                      fontSize: item.id === "mission" ? "clamp(1.25rem, 3.2vw, 2.25rem)" : "clamp(1.2rem, 3.5vw, 2.625rem)",
+                      fontSize: item.id === "mission" ? "clamp(15px, 3.2vw, 2.25rem)" : "clamp(1.2rem, 3.5vw, 2.625rem)",
                     }}
                   >
                     {item.content}
@@ -252,7 +252,7 @@ export default function TitleTabsSection() {
                 <p
                   className="mt-8 sm:mt-10"
                   style={{
-                    fontSize: "clamp(1rem, 1.5vw, 1.125rem)",
+                    fontSize: "clamp(10px, 1.5vw, 1.125rem)",
                     lineHeight: "1.8",
                     letterSpacing: "0.02em",
                     whiteSpace: "pre-line",
