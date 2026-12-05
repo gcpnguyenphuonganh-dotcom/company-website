@@ -94,11 +94,11 @@ export default function HeroSection() {
         <div className="max-w-4xl">
           {/* Badge */}
           <div
-            className={`inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 mb-8 transition-all duration-1000 ${isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+            className={`inline-flex items-center gap-1 sm:gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-2 py-1 sm:px-4 sm:py-2 mb-5 sm:mb-8 transition-all duration-1000 ${isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
               }`}
           >
-            <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse" />
-            <span className="text-white/80 text-sm">
+            <span className="w-1 h-1 sm:w-2 sm:h-2 bg-green-400 rounded-full animate-pulse shrink-0" />
+            <span className="text-white/80 text-[7px] leading-[10px] sm:text-sm">
               {t("hero.badge")}
             </span>
           </div>
