@@ -562,34 +562,13 @@ export default function Navbar() {
                         borderBottom: '1px solid #e2e6f0', background: '#eef2ff',
                       }}
                     >
-                      <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                        <div style={{
-                          width: 28, height: 28, borderRadius: 8, background: '#013478',
-                          display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0,
-                        }}>
-                          <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
-                            <rect x="1" y="1" width="6" height="6" rx="1.5" stroke="white" strokeWidth="1.5" />
-                            <rect x="9" y="1" width="6" height="6" rx="1.5" stroke="white" strokeWidth="1.5" />
-                            <rect x="1" y="9" width="6" height="6" rx="1.5" stroke="white" strokeWidth="1.5" />
-                            <rect x="9" y="9" width="6" height="6" rx="1.5" stroke="white" strokeWidth="1.5" />
-                          </svg>
-                        </div>
-                        <span style={{ fontSize: '0.9rem', fontWeight: 600, color: '#013478' }}>
-                          {t('menu.viewAll')}
-                        </span>
-                      </div>
+                      <span style={{ fontSize: '0.9rem', fontWeight: 600, color: '#013478' }}>
+                        {t('menu.viewAll')}
+                      </span>
                       <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
                         <path d="M2 7H12M7 2L12 7L7 12" stroke="#020c1a" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
                       </svg>
                     </Link>
-
-                    <p style={{
-                      fontSize: '0.68rem', fontWeight: 700, color: '#a0aab8',
-                      letterSpacing: '0.08em', textTransform: 'uppercase',
-                      padding: '0.75rem 1rem 0.25rem',
-                    }}>
-                      {t('navbar.products_dropdown.section_label')}
-                    </p>
 
                     {categoryGroups.map((cat) => {
                       const isOpen = openCatName === cat.name
