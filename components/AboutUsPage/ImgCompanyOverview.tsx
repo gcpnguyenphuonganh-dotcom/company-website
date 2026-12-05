@@ -225,14 +225,7 @@ export default function PhotoCollage() {
 
       {isMobile ? (
 
-        <div className="flex flex-col gap-4 px-4 py-6">
-          <div
-            className="relative w-full rounded-sm overflow-hidden cursor-pointer"
-            style={{ height: 220 }}
-            onClick={() => openImg(0)}
-          >
-            <Image src={PHOTOS[0]} alt="photo-1" fill className="object-cover" />
-          </div>
+        <div className="px-4 py-6">
           <MobilePhotoSlider onOpen={openImg} />
         </div>
       ) : (
