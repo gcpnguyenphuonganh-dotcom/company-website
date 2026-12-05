@@ -302,6 +302,12 @@
     },
 
     "global": {
+      "label": "Global Presence",
+      "groups": {
+        "japan": "Domestic Locations",
+        "global": "Global Bases",
+        "affiliate": "Affiliated Companies"
+      },
       "title": "Our Global Network",
       "desc": "Diamond Electric Holdings operates bases across Japan, Asia, Europe and North America, along with affiliated companies supporting our manufacturing worldwide.",
       "details": "Click here for details",

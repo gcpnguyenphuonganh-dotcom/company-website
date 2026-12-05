@@ -302,6 +302,12 @@
     },
 
     "global": {
+      "label": "Hệ thống tập đoàn",
+      "groups": {
+        "japan": "Cơ sở tại Nhật Bản",
+        "global": "Cơ sở tại nước ngoài",
+        "affiliate": "Công ty liên kết"
+      },
       "title": "Mạng lưới toàn cầu",
       "desc": "Diamond Electric Holdings có các cơ sở tại Nhật Bản, châu Á, châu Âu và Bắc Mỹ, cùng các công ty liên kết hỗ trợ hoạt động sản xuất trên toàn thế giới.",
       "details": "Xem chi tiết tại đây",
