@@ -152,7 +152,7 @@ export default function CareersPage() {
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <p className="text-xl font-medium text-gray-800 group-hover:text-[#013478] transition-colors duration-200">
+                    <p className="text-base sm:text-xl font-medium text-gray-800 group-hover:text-[#013478] transition-colors duration-200">
                       {f.title}
                     </p>
                     <span className="text-xs text-gray-400 group-hover:text-[#013478]/70 flex items-center gap-1 mt-0.5 transition-colors duration-200">
