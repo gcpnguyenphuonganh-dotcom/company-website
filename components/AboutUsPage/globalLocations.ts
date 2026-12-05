@@ -41,6 +41,7 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
     company: "Diamond Electric Holdings Co., Ltd.",
     region: "japan",
     country: "japan",
+    website: "https://www.diaelec-hd.co.jp/en/",
     offices: [
       {
         address: "1-15-27, Tsukamoto, Yodogawa-ku, Osaka 532-0026, Japan",
