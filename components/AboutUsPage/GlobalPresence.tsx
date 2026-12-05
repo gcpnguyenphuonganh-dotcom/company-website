@@ -138,7 +138,17 @@ export default function GlobalPresence() {
             <h2 className="text-3xl lg:text-4xl font-black text-[#020C1a] leading-tight mb-3">
               {t("about.global.title")}
             </h2>
-            <p className="text-sm text-slate-500 leading-relaxed">{t("about.global.desc")}</p>
+            <p className="text-sm text-slate-500 leading-relaxed">
+              {t("about.global.desc")}{" "}
+              <a
+                href="https://www.diaelec-hd.co.jp/en/about/base/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[#013478] hover:underline underline-offset-2 whitespace-nowrap"
+              >
+                {t("about.global.details", "Click here for details")} &rarr;
+              </a>
+            </p>
           </div>
 
           {total > 1 && (
