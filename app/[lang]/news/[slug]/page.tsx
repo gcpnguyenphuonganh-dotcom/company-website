@@ -175,8 +175,8 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
                 </div>
               )}
               {article.img && (
-                <div className="w-full rounded-2xl overflow-hidden mb-10">
-                  <img src={article.img} alt={article.title} className="w-full h-[420px] object-cover" />
+                <div className="w-full sm:rounded-2xl overflow-hidden mb-10">
+                  <img src={article.img} alt={article.title} className="w-full h-[220px] sm:h-[420px] object-cover" />
                 </div>
               )}
             </div>
