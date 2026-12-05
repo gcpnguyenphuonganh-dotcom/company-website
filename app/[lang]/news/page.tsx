@@ -346,8 +346,8 @@ export default function NewsPage() {
                 backgroundSize: "100% 100%, 30px 30px, 30px 30px",
               }} />
               <div className="max-w-3xl relative z-10" style={{ paddingLeft: "clamp(2rem, 10vw, 10rem)" }}>
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="w-8 h-px bg-blue-400" />
+                <div className="flex items-center gap-1.5 xl:gap-3 mb-4">
+                  <div className="w-4 xl:w-8 h-px bg-blue-400" />
                   <span className="text-[6px] xl:text-xs font-semibold tracking-[0.2em] text-blue-400 uppercase">
                     {t("news.hero.label")}
                   </span>
