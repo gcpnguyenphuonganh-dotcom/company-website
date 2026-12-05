@@ -121,7 +121,7 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
         <div className="text-center">
           <div className="text-6xl font-black text-black/10 mb-4">404</div>
           <p className="text-black/40 mb-6">Bài viết không tồn tại</p>
-          <button onClick={() => router.push("/news")}
+          <button onClick={() => router.push(`/${locale}/news`)}
             className="px-6 py-3 rounded-xl text-sm font-semibold border border-black/10 hover:bg-black/5 text-black transition-colors">
             ← Về Tin tức
           </button>
@@ -144,9 +144,9 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
           <div className={`transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
             {/* Breadcrumb */}
             <div className="flex items-center gap-2 text-xs text-black/30 mb-8">
-              <button onClick={() => router.push("/")} className="hover:text-black/55 transition-colors">Home</button>
+              <button onClick={() => router.push(`/${locale}`)} className="hover:text-black/55 transition-colors">Home</button>
               <span>/</span>
-              <button onClick={() => router.push("/news")} className="hover:text-black/55 transition-colors">News</button>
+              <button onClick={() => router.push(`/${locale}/news`)} className="hover:text-black/55 transition-colors">News</button>
               <span>/</span>
               <span className="text-black/55">{article.category}</span>
             </div>
@@ -264,7 +264,7 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               {others.map((rel) => (
-                <button key={rel.id} onClick={() => router.push(`/news/${rel.slug}`)}
+                <button key={rel.id} onClick={() => router.push(`/${locale}/news/${rel.slug}`)}
                   className="group text-left relative overflow-hidden rounded-2xl border border-black/10 hover:border-black/20 transition-all duration-200 hover:-translate-y-0.5 p-5 bg-white hover:shadow-md">
                   <div className="h-[2px] absolute top-0 left-0 right-0 rounded-t-2xl bg-black/10" />
                   <div className="flex items-center gap-2 mb-3">

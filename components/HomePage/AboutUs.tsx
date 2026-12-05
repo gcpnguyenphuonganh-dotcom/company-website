@@ -6,9 +6,12 @@ import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, Award, Users, Globe } from "lucide-react"
 import { useTranslation } from "react-i18next"
+import { useParams } from "next/navigation"
 
 export default function AboutPreview() {
   const { t } = useTranslation("common")
+  const params = useParams()
+  const lang = (params.lang as string) || "en"
   const [inView, setInView] = useState(false)
   const sectionRef = useRef<HTMLElement>(null)
 
@@ -114,7 +117,7 @@ export default function AboutPreview() {
               className={`transition-all duration-700 delay-700 ${inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
                 }`}
             >
-              <Link href="/about">
+              <Link href={`/${lang}/about`}>
                 <Button
                   size="lg"
                   className="w-full sm:w-auto bg-[#020c1a] text-white hover:bg-[#013478]/90 transition-all duration-300 hover:scale-105 group"

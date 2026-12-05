@@ -6,6 +6,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, ChevronDown } from "lucide-react"
 import { useTranslation } from "react-i18next"
+import { useParams } from "next/navigation"
 
 const particles = [
   { left: 5, top: 12, delay: 0.2, duration: 8 },
@@ -32,6 +33,8 @@ const particles = [
 
 export default function HeroSection() {
   const { t } = useTranslation("common")
+  const params = useParams()
+  const lang = (params.lang as string) || "en"
 
   const [mounted, setMounted] = useState(false)
   const [isLoaded, setIsLoaded] = useState(false)
@@ -146,7 +149,7 @@ export default function HeroSection() {
             className={`flex flex-wrap gap-4 transition-all duration-1000 delay-[1000ms] ${isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
               }`}
           >
-            <Link href="/products">
+            <Link href={`/${lang}/products`}>
               <Button
                 size="lg"
                 className="bg-white text-[#020c1a] hover:bg-white/90 transition-all duration-300 hover:scale-105 group"
