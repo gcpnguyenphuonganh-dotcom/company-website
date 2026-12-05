@@ -140,7 +140,7 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
 
       <main className="relative z-10 pt-16">
         {/* ── ARTICLE HERO ── */}
-        <section className="max-w-7xl mx-auto px-6 pt-14 pb-10">
+        <section className="max-w-7xl mx-auto px-6 pt-14 pb-4 sm:pb-10">
           <div className={`transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
             {/* Breadcrumb */}
             <div className="flex items-center gap-2 text-xs text-black/30 mb-8">
@@ -165,17 +165,17 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
                   </>
                 )}
               </div>
-              <h1 className="text-3xl md:text-4xl xl:text-5xl font-black  tracking-tight leading-[1.1] mb-6 text-black">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl xl:text-5xl font-black  tracking-tight leading-[1.1] mb-4 sm:mb-6 text-black">
                 {article.title}
               </h1>
 
               {article.excerpt && (
-                <div className="pl-4 mb-10 border-l-2 border-blue-300">
-                  <p className="text-black/50 text-lg text-justify leading-relaxed">{article.excerpt}</p>
+                <div className="pl-4 mb-6 sm:mb-10 border-l-2 border-blue-300">
+                  <p className="text-black/50 text-base sm:text-lg text-justify leading-relaxed">{article.excerpt}</p>
                 </div>
               )}
               {article.img && (
-                <div className="w-full sm:rounded-2xl overflow-hidden mb-10">
+                <div className="w-full sm:rounded-2xl overflow-hidden mb-0 sm:mb-10">
                   <img src={article.img} alt={article.title} className="w-full h-[220px] sm:h-[420px] object-cover" />
                 </div>
               )}
