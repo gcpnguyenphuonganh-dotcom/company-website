@@ -167,7 +167,7 @@ export default function CareerDetailPage() {
   return (
     <main className="min-h-screen bg-[#fafafa] px-6 py-25">
       <div className="max-w-5xl mx-auto space-y-10">
-        <h1 className="text-3xl font-bold text-gray-800">{data.title}</h1>
+        <h1 className="text-2xl sm:text-3xl font-bold text-gray-800">{data.title}</h1>
 
         {/* Job Openings */}
         <div>
