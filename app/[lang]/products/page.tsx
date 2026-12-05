@@ -260,7 +260,7 @@ function Banner({
           className="flex flex-col justify-center w-full lg:w-[45%]"
           style={{ opacity: fading ? 0 : 1, transform: fading ? "translateY(14px)" : "translateY(0)", transition: "opacity 0.38s ease, transform 0.38s ease" }}
         >
-          <h1 className="text-5xl lg:text-[62px] font-black text-white leading-[1.05] tracking-tight mb-3 max-w-2xl">{item.name}</h1>
+          <h1 className="text-3xl sm:text-5xl lg:text-[62px] font-black text-white leading-[1.05] tracking-tight mb-3 max-w-2xl">{item.name}</h1>
           <p className="text-slate-400 text-base leading-relaxed max-w-lg mb-8">{item.tagline}</p>
           <Button
             size="lg"
@@ -278,13 +278,13 @@ function Banner({
       {/* Nav arrows */}
       {[{ dir: "prev", onClick: prev, path: "M15 18l-6-6 6-6" }, { dir: "next", onClick: next, path: "M9 18l6-6-6-6" }].map((a, i) => (
         <button key={a.dir} onClick={a.onClick}
-          className={`absolute ${i === 0 ? "left-4" : "right-4"} top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-white/8 hover:bg-white/18 text-white flex items-center justify-center transition-all backdrop-blur-sm border border-white/10`}>
+          className={`absolute ${i === 0 ? "left-4" : "right-4"} top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-white/8 hover:bg-white/18 text-white hidden sm:flex items-center justify-center transition-all backdrop-blur-sm border border-white/10`}>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d={a.path} /></svg>
         </button>
       ))}
 
       {/* Dots */}
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 hidden sm:flex gap-2 z-10">
         {products.map((_, i) => (
           <button key={i} onClick={() => go(i)}
             className="h-[3px] rounded-full transition-all duration-300"
