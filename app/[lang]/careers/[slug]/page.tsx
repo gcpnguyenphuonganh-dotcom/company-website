@@ -233,11 +233,11 @@ export default function CareerDetailPage() {
         </div>
 
         {/* Contact Form */}
-        <section className="py-10 bg-white rounded-xl shadow-md px-10">
-          <h2 className="text-3xl font-bold text-gray-800 mb-6">
+        <section className="py-6 px-5 sm:py-10 sm:px-10 bg-white rounded-xl shadow-md">
+          <h2 className="text-xl sm:text-3xl font-bold text-gray-800 mb-4 sm:mb-6">
             {t("career.contact_title")}
           </h2>
-          <form onSubmit={handleSubmit} className="space-y-6">
+          <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-6">
             <div>
               <label className="block text-gray-700 font-semibold mb-1">
                 {t("career.field_name")}
@@ -246,7 +246,7 @@ export default function CareerDetailPage() {
                 type="text" name="name" value={formData.name}
                 onChange={handleChange} required
                 placeholder={t("career.placeholder_name")}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent"
+                className="w-full px-4 py-2.5 sm:py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent"
               />
             </div>
             <div>
@@ -257,7 +257,7 @@ export default function CareerDetailPage() {
                 type="email" name="email" value={formData.email}
                 onChange={handleChange} required
                 placeholder="email@example.com"
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent"
+                className="w-full px-4 py-2.5 sm:py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent"
               />
             </div>
             <div>
@@ -268,7 +268,7 @@ export default function CareerDetailPage() {
                 type="tel" name="phone" value={formData.phone}
                 onChange={handleChange} required
                 placeholder="0912xxxxxx"
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent"
+                className="w-full px-4 py-2.5 sm:py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent"
               />
             </div>
             <div>
@@ -278,7 +278,7 @@ export default function CareerDetailPage() {
               <div
                 onDrop={handleDrop} onDragOver={handleDragOver}
                 onClick={() => fileInputRef.current?.click()}
-                className="w-full px-4 py-12 border-2 border-dashed border-gray-400 rounded-lg text-center cursor-pointer hover:border-gray-500 transition-colors duration-200"
+                className="w-full px-4 py-8 sm:py-12 border-2 border-dashed border-gray-400 rounded-lg text-center cursor-pointer hover:border-gray-500 transition-colors duration-200"
               >
                 {formData.cv
                   ? <p className="text-gray-800 font-medium">{formData.cv.name}</p>
