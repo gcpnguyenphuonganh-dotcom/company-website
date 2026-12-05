@@ -95,7 +95,7 @@ export default function TitleTabsSection() {
       >
         <h2
           className="
-            text-[28px]
+            text-[25px]
             sm:text-[2.5rem]
             lg:text-4xl
             font-black

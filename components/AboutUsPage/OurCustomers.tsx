@@ -30,7 +30,7 @@ export default function OurCustomers() {
         {/* LEFT: DESCRIPTION */}
         <div className="max-w-[520px]">
           <SectionLabel>{t("customers.label")}</SectionLabel>
-          <h2 className="text-[28px] sm:text-3xl lg:text-4xl font-black text-[#020c1a] mb-6 leading-snug">
+          <h2 className="text-[25px] sm:text-3xl lg:text-4xl font-black text-[#020c1a] mb-6 leading-snug">
             {t("customers.title")}
           </h2>
           <p className="text-gray-600 text-justify leading-relaxed text-[14px]">
