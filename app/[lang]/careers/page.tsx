@@ -93,7 +93,7 @@ export default function CareersPage() {
   return (
     <main className="min-h-screen text-gray-650 font-sans mt-16 sm:mt-20">
       {/* ── 1. HERO ── */}
-      <section className="relative overflow-hidden text-center h-[300px] sm:h-[400px] lg:h-[500px]">
+      <section className="relative overflow-hidden text-center h-[240px] sm:h-[400px] lg:h-[500px]">
         <div className="absolute inset-0">
           <img src="/Career/hiring.png" alt="Banner" className="w-full h-full object-cover object-center" />
           <div className="absolute inset-0 bg-black/50 sm:bg-black/40"></div>
