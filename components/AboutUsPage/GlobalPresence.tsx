@@ -95,6 +95,19 @@ export default function GlobalPresence() {
     return () => clearInterval(id);
   }, [paused, total, page]); // `page` resets the timer after manual navigation
 
+  /* Slider height follows the current slide so the dots sit right under the list */
+  const slideRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const [height, setHeight] = useState<number | undefined>(undefined);
+  useEffect(() => {
+    const el = slideRefs.current[page];
+    if (!el) return;
+    const update = () => setHeight(el.offsetHeight);
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [page]);
+
   /* Swipe (mobile) */
   const startX = useRef<number | null>(null);
   const onTouchStart = (e: React.TouchEvent) => {
@@ -141,7 +154,8 @@ export default function GlobalPresence() {
 
         {/* ── Slider ── */}
         <div
-          className="overflow-hidden"
+          className="overflow-hidden transition-[height] duration-700 ease-in-out"
+          style={{ height }}
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
           onFocusCapture={() => setPaused(true)}
@@ -154,7 +168,14 @@ export default function GlobalPresence() {
             style={{ transform: `translateX(-${page * 100}%)` }}
           >
             {slides.map((s, si) => (
-              <div key={si} aria-hidden={si !== page} className="w-full shrink-0">
+              <div
+                key={si}
+                ref={(el) => {
+                  slideRefs.current[si] = el;
+                }}
+                aria-hidden={si !== page}
+                className="w-full shrink-0"
+              >
                 {/* Group heading with dark rule */}
                 <h3 className="text-base lg:text-lg font-extrabold text-[#020C1a] pb-3 border-b-2 border-[#020C1a]">
                   {t(`about.global.groups.${s.region}`, s.title)}
@@ -172,7 +193,7 @@ export default function GlobalPresence() {
 
         {/* ── Dots ── */}
         {total > 1 && (
-          <div className="flex justify-center gap-2 mt-10">
+          <div className="flex justify-center gap-2 mt-4">
             {slides.map((_, i) => (
               <button
                 key={i}
