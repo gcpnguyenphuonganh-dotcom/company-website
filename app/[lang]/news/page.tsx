@@ -121,7 +121,7 @@ function ArticleListItem({ article, onClick }: { article: Article; onClick: () =
           </span>
           <span className="text-xs text-black/40">{formattedDate}</span>
         </div>
-        <h3 className="text-base sm:text-lg font-semibold text-black leading-snug group-hover:underline">
+        <h3 className="text-xs sm:text-lg font-semibold text-black leading-snug group-hover:underline">
           {article.title}
         </h3>
         <p className="text-sm text-black/50 line-clamp-2 leading-relaxed">
@@ -348,7 +348,7 @@ export default function NewsPage() {
               <div className="max-w-3xl relative z-10" style={{ paddingLeft: "clamp(2rem, 10vw, 10rem)" }}>
                 <div className="flex items-center gap-3 mb-4">
                   <div className="w-8 h-px bg-blue-400" />
-                  <span className="text-[8px]  xl:text-xs font-semibold tracking-[0.2em] text-blue-400 uppercase">
+                  <span className="text-[6px] xl:text-xs font-semibold tracking-[0.2em] text-blue-400 uppercase">
                     {t("news.hero.label")}
                   </span>
                 </div>
