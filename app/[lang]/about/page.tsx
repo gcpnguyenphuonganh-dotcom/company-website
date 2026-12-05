@@ -41,7 +41,7 @@ export default function AboutUs() {
           className="relative py-12 sm:py-28 text-white" 
           style={{ maxWidth: 1280, margin: "0 auto", paddingInline: "clamp(1rem, 6vw, 6rem)" }}
         >
-          <h1 className="text-2xl sm:text-5xl lg:text-7xl font-black leading-[1.05] tracking-tight mb-4 sm:mb-8 drop-shadow-lg max-w-5xl">
+          <h1 className="text-[28px] sm:text-5xl lg:text-7xl font-black leading-[1.05] tracking-tight mb-4 sm:mb-8 drop-shadow-lg max-w-5xl">
             {t("about.hero.title_1")} <span className="text-[#00B0FF]">{t("about.hero.title_highlight_1")}</span><br />
             {t("about.hero.title_2")} <span className="text-[#00B0FF]">{t("about.hero.title_highlight_2")}</span>
           </h1>
@@ -49,7 +49,7 @@ export default function AboutUs() {
             {t("about.hero.description")}
           </p>
           {/* Key metrics: employees, projects, years, countries */}
-          <div className="flex flex-wrap gap-x-6 gap-y-4 sm:gap-10">
+          <div className="grid grid-cols-4 gap-3 sm:flex sm:flex-wrap sm:gap-10">
             {([
               ["600+", t("about.hero.stat_employees")],
               ["60+", t("about.hero.stat_customers")],
@@ -57,8 +57,8 @@ export default function AboutUs() {
               ["10+", t("about.hero.stat_countries")],
             ] as [string, string][]).map(([num, label]) => (
               <div key={label}>
-                <div className="text-xl sm:text-3xl font-black mb-1">{num}</div>
-                <div className="text-white/80 text-xs sm:text-sm">{label}</div>
+                <div className="text-lg sm:text-3xl font-black mb-1">{num}</div>
+                <div className="text-white/80 text-[10px] leading-tight sm:text-sm">{label}</div>
               </div>
             ))}
           </div>
