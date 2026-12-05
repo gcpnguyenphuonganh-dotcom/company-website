@@ -12,7 +12,6 @@ const PHOTOS = [
   '/AboutUs/CompanyOverview/5.png',
   '/Home/AboutUs/AboutUs.png',
   '/AboutUs/CompanyOverview/7.png',
-  '/AboutUs/CompanyOverview/8.png',
 ];
 
 const CANVAS_W = 1850;
