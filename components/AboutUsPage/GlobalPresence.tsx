@@ -135,7 +135,7 @@ export default function GlobalPresence() {
                 {t("about.global.label", "Global Presence")}
               </span>
             </div>
-            <h2 className="text-3xl lg:text-4xl font-black text-[#020C1a] leading-tight mb-3">
+            <h2 className="text-[28px] sm:text-3xl lg:text-4xl font-black text-[#020C1a] leading-tight mb-3">
               {t("about.global.title")}
             </h2>
             <p className="text-sm text-slate-500 leading-relaxed">

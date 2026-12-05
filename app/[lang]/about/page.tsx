@@ -71,7 +71,7 @@ export default function AboutUs() {
             {/* Left column: company description */}
             <div>
               <SectionLabel>{t("about.overview.label")}</SectionLabel>
-              <h2 className="text-4xl font-black text-[#020C1a] leading-tight mb-6">
+              <h2 className="text-[28px] sm:text-4xl font-black text-[#020C1a] leading-tight mb-6">
                 {t("about.overview.title")}
               </h2>
               <p className="text-slate-500 text-justify leading-relaxed mb-5">{t("about.overview.desc_1")}</p>
@@ -106,7 +106,7 @@ export default function AboutUs() {
       <section id="history" className="py-24 scroll-mt-20">
         <div style={{ maxWidth: 1280, margin: "0 auto", padding: "0 clamp(1rem, 6vw, 6rem)" }}>
           <SectionLabel>{t("about.timeline.label")}</SectionLabel>
-          <h2 className="text-4xl font-black text-[#020C1a] mb-14">{t("about.timeline.title")}</h2>
+          <h2 className="text-[28px] sm:text-4xl font-black text-[#020C1a] mb-14">{t("about.timeline.title")}</h2>
           <div className="relative">
             {/* Timeline vertical line (displayed on md and above only) */}
             <div className="absolute left-[88px] top-0 bottom-0 w-px bg-slate-100 hidden md:block" />
@@ -201,7 +201,7 @@ export default function AboutUs() {
             
             <div className="flex-1 flex flex-col justify-center w-full">
               <SectionLabel light={false}>{t("about.hanoi.label")}</SectionLabel>
-              <h2 className="text-3xl xl:text-4xl font-black text-[#0d1f3c] leading-[1.12] tracking-tight mb-5 mt-4" >
+              <h2 className="text-[28px] sm:text-3xl xl:text-4xl font-black text-[#0d1f3c] leading-[1.12] tracking-tight mb-5 mt-4" >
                 {t("about.hanoi.title_1")}{" "}
                 <em className="not-italic ">{t("about.hanoi.title_highlight")}</em> {t("about.hanoi.title_2")}
               </h2>
@@ -263,7 +263,7 @@ export default function AboutUs() {
            
             <div className="max-w-[650px]">
               <SectionLabel>{t("about.group.label")}</SectionLabel>
-              <h2 className="text-3xl font-black text-[#020C1a] text-justify mb-3">{t("about.group.title")}</h2>
+              <h2 className="text-[28px] sm:text-3xl font-black text-[#020C1a] text-justify mb-3">{t("about.group.title")}</h2>
               <p className="text-slate-500  text-sm  leading-relaxed">{t("about.group.desc")}</p>
             </div>
            
@@ -307,8 +307,8 @@ export default function AboutUs() {
           style={{ maxWidth: 1280, margin: "0 auto", padding: "0 clamp(1rem, 6vw, 6rem)" }}
           className="flex flex-col items-center text-center gap-4"
         >
-          <h2 className="text-3xl font-black text-[#020c1a]">{t("about.cta.title")}</h2>
-          <h2 className="text-3xl font-black text-[#020c1a]">{t("about.cta.title_1")}</h2>
+          <h2 className="text-[28px] sm:text-3xl font-black text-[#020c1a]">{t("about.cta.title")}</h2>
+          <h2 className="text-[28px] sm:text-3xl font-black text-[#020c1a]">{t("about.cta.title_1")}</h2>
           <p className="text-[#020c1a]/60 text-sm max-w-md">{t("about.cta.desc")}</p>
           <Button
             size="lg"
