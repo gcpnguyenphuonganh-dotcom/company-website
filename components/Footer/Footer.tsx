@@ -53,7 +53,7 @@ export default function Footer() {
       <div className="max-w-[1200px] mx-auto">
 
         {/* Top Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_0.5fr_1.6fr] gap-8 lg:gap-16 mb-10 lg:mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_0.8fr_1.6fr] gap-8 lg:gap-8 mb-10 lg:mb-12">
 
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
@@ -126,6 +126,20 @@ export default function Footer() {
               <Link key={item.href} href={item.href} className={linkClass}>
                 {t(item.labelKey)}
               </Link>
+            ))}
+            {[
+              { labelKey: "footer.privacy_policy", href: "https://www.diaelec-hd.co.jp/en/privacy/" },
+              { labelKey: "footer.site_policy", href: "https://www.diaelec-hd.co.jp/en/site-policy/" },
+            ].map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={linkClass}
+              >
+                {t(item.labelKey)}
+              </a>
             ))}
           </div>
 

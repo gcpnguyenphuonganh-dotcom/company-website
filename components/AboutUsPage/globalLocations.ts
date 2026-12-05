@@ -1,5 +1,5 @@
 /**
- * Global Presence data – text matches the provided reference list exactly.
+ * Global Presence data – text matches the updated reference list.
  * Company names & addresses are the same for every language.
  * If `map` is omitted, a Google Maps search link is generated from the address.
  */
@@ -52,7 +52,7 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
   },
   {
     id: "dze-mfg",
-    company: "Diamond Electric Holdings Co., Ltd.",
+    company: "Diamond & Zebra Electric Mfg. Co., Ltd.",
     region: "japan",
     country: "japan",
     offices: [
@@ -71,7 +71,7 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
         map: "https://maps.app.goo.gl/EQ4ZoF5ebyoe5WLv8",
       },
       {
-        name: "DZ Lab.",
+        name: "DZ-Lab.",
         address: "2-8-7 Tagawa, Yodogawa-ku, Osaka, 532-0027, Japan",
         tel: "+81-6-6195-5230",
         fax: "+81-6-6195-5260",
@@ -115,14 +115,14 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
     country: "japan",
     offices: [
       {
-        name: "Factory No. 1 & No. 2",
+        name: "Factory No.1 & No.2",
         address: "18 Nanei-cho, Tottori 689-1192, Japan",
         tel: "+81-857-53-1121",
         fax: "+81-857-53-1104",
         map: "https://maps.app.goo.gl/CYpEfk8KD1ShLX4w6",
       },
       {
-        name: "Factory No. 3",
+        name: "Factory No.3",
         address: "15 Nanei-cho, Tottori 689-1192, Japan",
         tel: "+81-857-51-7350",
         fax: "+81-857-51-7351",
@@ -154,7 +154,7 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
       {
         address: "75-1 Omonogawamachi Nankata Ezozuka, Yokote-City, Akita 013-0213, Japan",
         tel: "+81-182-22-5633",
-        fax: "+81-182-22-2056",
+        fax: "+81-182-56-2056",
         map: "https://goo.gl/maps/YABF6aLfQZMCEb9h8",
       },
     ],
@@ -163,13 +163,13 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
   /* ───────────── Global bases ───────────── */
   {
     id: "demc-usa",
-    company: "Diamond Electric Mfg. Co. - USA",
+    company: "Diamond Electric Mfg. Corporation",
     region: "global",
     country: "usa",
     website: "https://diamond-us.com/",
     offices: [
       {
-        name: "West Virgina Head Office",
+        name: "West Virginia Head Office",
         address: "Eleanor Industrial Parkway, State Route 62, Eleanor, WV, 25070, U.S.A.",
         tel: "+1-304-586-0070",
         fax: "+1-304-586-0075",
@@ -194,6 +194,7 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
       {
         address: "2500 Esztergom Rubik Erno Utca 1. Hungary",
         tel: "+36-33-542-200",
+        fax: "+36-33-542-201",
         map: "https://goo.gl/maps/AAP6S3epKLZemZw56",
       },
     ],
@@ -220,8 +221,9 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
     country: "thailand",
     offices: [
       {
+        name: "Factory",
         address:
-          "780 Moo9,Gateway City Industrial Estate Soi6, Huasamrong, Plaengyao, Chachoengsao 24190 Thailand",
+          "781 Moo 9, Gateway City Industrial Estate Soi 10, Tambol Huasamrong, Amphur Plaengyao, Chachoengsao, 24190 Thailand",
         tel: "+66-38-086-716",
       },
     ],
@@ -235,7 +237,7 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
       {
         address: "122/20 Moo 6, Tambon Bang Phriang, Amphoe Bang Bo, Samut Prakarn, 10560 Thailand",
         tel: "+66(0)2-170-8282",
-        fax: "+66(0)2 - 170-9868",
+        fax: "+66(0)2-170-9868",
       },
     ],
   },
@@ -247,7 +249,7 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
     offices: [
       {
         address: "Room 202 Building B, No.898 Jiujing Town Songjiang District Shanghai, China",
-        tel: "+86-21-576-36475",
+        tel: "+86-21-576-36475 (main)",
         fax: "+86-21-576-36852",
         map: "https://goo.gl/maps/RXp93b7nX9p4KxfA7",
       },
@@ -282,13 +284,13 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
   },
   {
     id: "de-india",
-    company: "Diamond Electric India Pvt. Ltd.",
+    company: "DE Diamond Electric India Pvt. Ltd.",
     region: "global",
     country: "india",
     offices: [
       {
         address:
-          "Plot No.38, Sector-5, HSIIDC Growth Centre, Phase-IIBawal Dist. Rewari, Haryana India",
+          "Plot No.38, Sector-5, HSIIDC Growth Centre, Phase-II Bawal Distt.Rewari, Haryana India",
         tel: "+91-9053-029816",
         map: "https://goo.gl/maps/CcXMCByMb97rhYVt9",
       },
@@ -303,8 +305,7 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
       {
         address:
           "Plot No.116A, 2nd Main Road, Sidco Industrial Estate, Thirumazhisai, Chennai-600124, Tamil Nadu, India",
-        tel: "+91-44-42852001,02,03",
-        fax: "+91-44-42852004",
+        tel: "+91-44-2999-3712",
       },
     ],
   },
@@ -317,13 +318,13 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
       {
         name: "Head Office",
         address:
-          "Lot I.3, Dai Dong-Hoan Son industrial park, Dai Dong commune, Bac Ninh City, Vietnam",
+          "Lot I.3, Dai Dong-Hoan Son industrial park, Dai Dong commune, Bac Ninh province, Vietnam",
         tel: "+84-2223-847-435",
         fax: "+84-2223-847-437",
         map: "https://goo.gl/maps/PkxXBLDjwqJM3RsP8",
       },
       {
-        name: "Hanoi Mini Lab",
+        name: "Hanoi Mini Lab.",
         address: "M floor, TTC Tower building, 19 Duy Tan, Cau Giay ward, Hanoi city, Vietnam",
         tel: "+84-2432-123-407",
         map: "https://goo.gl/maps/fYYzLJogmFp7F9mU8",
@@ -405,6 +406,13 @@ export const GLOBAL_LOCATIONS: CompanyLocation[] = [
   },
 ];
 
+/** Group order + fallback titles (overridable via i18n: about.global.groups.<region>) */
+export const GROUPS: { region: Region; title: string }[] = [
+  { region: "japan", title: "Domestic Locations" },
+  { region: "global", title: "Global Bases" },
+  { region: "affiliate", title: "Affiliated Companies" },
+];
+
 /** Google Maps link: official link if available, otherwise a search by address */
 export const getMapUrl = (office: Office) =>
   office.map ??
@@ -413,7 +421,11 @@ export const getMapUrl = (office: Office) =>
 /**
  * Phone → tel: link
  * "+66(0)2-170-8282"          -> "tel:+6621708282"
- * "+91-44-42852001,02,03"     -> "tel:+914442852001" (first number only)
+ * "+86-21-576-36475 (main)"   -> "tel:+862157636475"
  */
 export const toTelHref = (phone: string) =>
-  `tel:${phone.split(",")[0].replace("(0)", "").replace(/[^\d+]/g, "")}`;
+  `tel:${phone
+    .split(",")[0]
+    .replace(/\(main\)/i, "")
+    .replace("(0)", "")
+    .replace(/[^\d+]/g, "")}`;
