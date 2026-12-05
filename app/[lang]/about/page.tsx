@@ -41,7 +41,7 @@ export default function AboutUs() {
           className="relative py-12 sm:py-28 text-white" 
           style={{ maxWidth: 1280, margin: "0 auto", paddingInline: "clamp(1rem, 6vw, 6rem)" }}
         >
-          <h1 className="text-[28px] sm:text-5xl lg:text-7xl font-black leading-[1.05] tracking-tight mb-4 sm:mb-8 drop-shadow-lg max-w-5xl">
+          <h1 className="text-[32px] sm:text-5xl lg:text-7xl font-black leading-[1.05] tracking-tight mb-4 sm:mb-8 drop-shadow-lg max-w-5xl">
             {t("about.hero.title_1")} <span className="text-[#00B0FF]">{t("about.hero.title_highlight_1")}</span><br />
             {t("about.hero.title_2")} <span className="text-[#00B0FF]">{t("about.hero.title_highlight_2")}</span>
           </h1>
