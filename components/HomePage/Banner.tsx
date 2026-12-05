@@ -46,7 +46,7 @@ export default function HeroSection() {
 
 
   return (
-    <section className="relative h-[600px] sm:h-[650px] md:h-[750px] lg:h-[850px] xl:h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-[700px] py-12 sm:py-0 sm:min-h-0 sm:h-[650px] md:h-[750px] lg:h-[850px] xl:h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -156,12 +156,25 @@ export default function HeroSection() {
               </Button>
             </Link>
           </div>
+
+          {/* Scroll Indicator – mobile: sits right below the CTA button */}
+          <div
+            className={`sm:hidden flex justify-center mt-8 transition-all duration-1000 delay-[1200ms] ${isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+              }`}
+          >
+            <div className="flex flex-col items-center gap-2 animate-bounce">
+              <span className="text-white/50 text-xs uppercase tracking-widest">
+                {t("hero.scroll")}
+              </span>
+              <ChevronDown className="w-5 h-5 text-white/50" />
+            </div>
+          </div>
         </div>
       </div>
 
       {/* Scroll Indicator */}
       <div
-        className={`absolute bottom-2 sm:bottom-10 left-1/2 -translate-x-1/2 z-20 transition-all duration-1000 delay-[1200ms] ${isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+        className={`hidden sm:block absolute bottom-10 left-1/2 -translate-x-1/2 z-20 transition-all duration-1000 delay-[1200ms] ${isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           }`}
       >
         <div className="flex flex-col items-center gap-2 animate-bounce">
