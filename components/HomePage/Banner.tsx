@@ -161,7 +161,7 @@ export default function HeroSection() {
 
       {/* Scroll Indicator */}
       <div
-        className={`absolute bottom-10 left-1/2 -translate-x-1/2 z-20 transition-all duration-1000 delay-[1200ms] ${isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+        className={`absolute bottom-2 sm:bottom-10 left-1/2 -translate-x-1/2 z-20 transition-all duration-1000 delay-[1200ms] ${isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           }`}
       >
         <div className="flex flex-col items-center gap-2 animate-bounce">
