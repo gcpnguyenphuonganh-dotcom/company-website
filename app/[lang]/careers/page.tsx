@@ -111,7 +111,7 @@ export default function CareersPage() {
       {/* ── 2. RECRUITMENT FIELDS ── */}
       <section className="px-6 py-20 max-w-6xl mx-auto">
         <div className="mb-8">
-          <h2 className="text-3xl font-bold text-gray-800">{t("careers.fields.title")}</h2>
+          <h2 className="text-[25px] sm:text-3xl font-bold text-gray-800">{t("careers.fields.title")}</h2>
         </div>
 
         <div className="flex gap-3 mb-6 w-fit">
@@ -175,7 +175,7 @@ export default function CareersPage() {
       {/* ── 3. HIRING PROCESS ── */}
       <section className="px-6 py-20 bg-[#fafafa]">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl font-bold text-gray-800 mb-12 text-center">{t("careers.process.title")}</h2>
+          <h2 className="text-[25px] sm:text-3xl font-bold text-gray-800 mb-12 text-center">{t("careers.process.title")}</h2>
           <div className="flex flex-col gap-10">
             {steps.map((step, index) => {
               const Icon = step.icon;
@@ -201,7 +201,7 @@ export default function CareersPage() {
       <section className="px-6 py-20 bg-[#fff]">
         <div className="max-w-6xl mx-auto">
           <div className="mb-12 text-center">
-            <h2 className="text-3xl font-bold text-gray-800">{t("careers.why.title")}</h2>
+            <h2 className="text-[25px] sm:text-3xl font-bold text-gray-800">{t("careers.why.title")}</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {benefits.map((b, i) => (
